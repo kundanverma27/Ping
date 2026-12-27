@@ -1,11 +1,11 @@
 
-💬 WhatsApp Add-On (Privacy-Focused Expo App)
+💬 Ping (Privacy-Focused Expo App)
 
 A privacy-first WhatsApp-inspired communication app built using Expo (React Native) with local storage architecture.
 The project includes both Client (mobile app) and Server (optional backend) components, structured for modular scalability and complete data ownership.
 
 🧱 Project Structure
-📦 whatsapp-add-on
+📦 Ping
  ┣ 📂 Client        # Expo React Native frontend
  ┣ 📂 server        # Node.js / Express backend (optional)
  ┣ 📜 .gitignore
